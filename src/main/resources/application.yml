@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: spring-ai-bedrock-demo
+
+  ai:
+    bedrock:
+      region: us-east-1
+
+      anthropic:
+        chat:
+          enabled: true
+          model: anthropic.claude-3-sonnet-20240229-v1:0
+          temperature: 0.2
+          max-tokens: 512
+
